@@ -1,5 +1,7 @@
 # NexusOps 研发运维故障研判与协同处置平台
 
+![NexusOps 运行总览](docs/screenshots/operations-overview.png)
+
 NexusOps 是面向研发与 SRE 场景的多 Agent 故障研判与协同处置平台，提供监控告警接入、Incident 管理、影响评估、运维知识检索、根因假设生成、人工审批、受控工具队列和审计追踪。
 
 项目重点不是让大模型直接操作生产环境，而是将故障理解、影响评估、知识证据、根因分析和安全审查拆分为不同 Agent，由 CoordinatorAgent 通过 Blackboard 组织协作，并将所有写操作放入受控业务流程。
